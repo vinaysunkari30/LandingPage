@@ -14,7 +14,7 @@ const App = () => {
           </div>
         </div>
         <div className="w-full flex justify-center items-center order md:order-1 mt-3">
-          <img className="w-80" src="IPhone2.png" />
+          <img className="w-80" src="/IPhone2.png" />
         </div>
       </div>
     </div>
